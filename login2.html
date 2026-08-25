@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/login2.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-card">
+            <div class="card-header">
+                <h2>Sign In</h2>
+                <p>Access your ProLogin account</p>
+            </div>
+
+            <form class="login-form">
+                <!-- Username Input -->
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-user input-icon"></i>
+                        <input type="text" id="username" placeholder="Enter your username" required>
+                    </div>
+                </div>
+
+                <!-- Password Input -->
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-lock input-icon"></i>
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                    </div>
+                </div>
+
+                <!-- Remember Me & Forgot Password -->
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox">
+                        Remember me
+                    </label>
+                    <a href="#" class="forgot-link"><i class="fa-solid fa-key"></i> Forgot password?</a>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="submit-btn">
+                    Login <i class="fa-solid fa-arrow-right btn-icon"></i>
+                </button>
+
+                <!-- Social Divider -->
+                <div class="divider">
+                    <p class="divider-text">Or continue with</p>
+                </div>
+
+                <!-- Social Login Buttons -->
+                <div class="social-buttons">
+                    <button type="button" class="social-btn google-btn">
+                        <i class="fa-brands fa-google social-icon"></i> Google
+                    </button>
+                    <button type="button" class="social-btn apple-btn">
+                        <i class="fa-brands fa-apple social-icon"></i> Apple
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* p{
+    color: red;
+}
+#p2{
+    color: blue;
+}
+.size{
+    font-size: 20px;
+}
+.x{
+    background-color:rgba(0, 255, 255, 0.527);
+} */
+
+
+h3{
+  /* background-color: rgba(255, 0, 0, 0.197);  */
+  background-image: url(https://i.pinimg.com/736x/ae/9b/6a/ae9b6a687cacdeb624a63d31b8ed65ad.jpg);
+  background-repeat:repeat-y;  
+  background-position: center;
+}
+
+p{
+    background-color: blue;
+    opacity: 50%;
+}
